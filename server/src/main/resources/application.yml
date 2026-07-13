@@ -1,0 +1,64 @@
+# ==========================================
+# 商丘市农业农村局智能农田管理系统 — 应用配置
+# ==========================================
+
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+spring:
+  application:
+    name: agri-farmland-system
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/agri_farmland?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&createDatabaseIfNotExist=true
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: '123456'
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 20
+      idle-timeout: 300000
+      max-lifetime: 1200000
+      connection-timeout: 30000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+        jdbc:
+          batch_size: 20
+    open-in-view: false
+
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 10MB
+      max-request-size: 50MB
+
+  ai:
+    deepseek:
+      api-key: sk-dev-placeholder
+
+jwt:
+  secret: c2hhbmdxaXVfYWdyaV9zeXN0ZW1fand0X3NlY3JldF9rZXlfMjAyNl8wNjI1X3NlY3VyZQ==
+  expiration: 86400000
+
+file:
+  upload:
+    dir: D:/uploads/
+    max-size: 10485760
+
+logging:
+  level:
+    com.sqnu: debug
+    org.springframework.security: info
+    org.hibernate.SQL: warn

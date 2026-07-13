@@ -1,0 +1,57 @@
+{
+  "description": "商丘市地理标志农产品及特色农产品品牌数据",
+  "source": "商丘市农业农村局, 河南省人民政府, 河南日报",
+  "updateDate": "2025",
+  "summary": {
+    "totalGeographicalIndicationProducts": 20,
+    "totalProvinceLevelBrands": 97,
+    "totalRegionalPublicBrands": 22,
+    "provinceRank": 2,
+    "annualOutputValue": "超170亿元"
+  },
+  "nationalBrandProducts": [
+    {
+      "name": "永城富硒小麦粉",
+      "category": "粮食",
+      "brandLevel": "中国农业品牌目录（农产品区域公用品牌）",
+      "features": "以富含硒元素为特色，永城市支柱产业"
+    },
+    {
+      "name": "柘城辣椒",
+      "category": "蔬菜/调味品",
+      "brandLevel": "中国农业品牌目录（农产品区域公用品牌）",
+      "features": "三樱椒品种，知名品牌'亚东柘宝'",
+      "characteristicAdvantageZone": "河南特色农产品优势区"
+    }
+  ],
+  "geographicalIndicationProducts": [
+    {"name": "宁陵金顶谢花酥梨", "county": "宁陵县", "features": "皮薄酥脆、汁多味甜", "advantageZone": "中国特色农产品优势区"},
+    {"name": "柘城辣椒", "county": "柘城县", "features": "三樱椒品质优良"},
+    {"name": "民权花生", "county": "民权县", "features": "品质优良，2025年获认定"},
+    {"name": "永城面粉（富硒小麦粉）", "county": "永城市", "features": "富硒特色"},
+    {"name": "夏邑西瓜", "county": "夏邑县", "features": "品质优良", "advantageZone": "河南特色农产品优势区"},
+    {"name": "夏邑白菜", "county": "夏邑县", "features": "品质优良"},
+    {"name": "娄店芦笋", "county": "睢阳区", "features": "品质优良"},
+    {"name": "虞城荠菜", "county": "虞城县", "features": "品质优良"},
+    {"name": "惠楼山药", "county": "虞城县", "features": "品质优良"},
+    {"name": "郭村马铃薯", "county": "睢阳区", "features": "品质优良"},
+    {"name": "虞城酥梨", "county": "虞城县", "features": "品质优良"},
+    {"name": "冯桥红薯", "county": "睢阳区", "features": "品质优良"},
+    {"name": "虞城苹果", "county": "虞城县", "features": "品质优良"},
+    {"name": "夏邑何首乌", "county": "夏邑县", "features": "中药材"},
+    {"name": "勒马花生", "county": "睢阳区", "features": "品质优良"},
+    {"name": "李口西瓜", "county": "睢阳区", "features": "品质优良"},
+    {"name": "虞城黄冢花生", "county": "虞城县", "features": "品质优良"},
+    {"name": "梁园辣椒", "county": "梁园区", "features": "品质优良"},
+    {"name": "民权葡萄", "county": "民权县", "features": "品质优良"},
+    {"name": "睢阳黄花菜", "county": "睢阳区", "features": "品质优良"},
+    {"name": "夏邑板山羊", "county": "夏邑县", "features": "畜牧产品"}
+  ],
+  "otherNotableBrands": [
+    {"name": "应天庄园西瓜", "county": "夏邑县"},
+    {"name": "孙福集小青菜", "county": "梁园区", "certification": "名特优新农产品（2024年12月入选）"},
+    {"name": "李口小青菜", "county": "睢阳区", "certification": "名特优新农产品（2022年入选）"},
+    {"name": "梁园草莓", "county": "梁园区", "certification": "名特优新农产品（2020年入选）"},
+    {"name": "水池铺辣椒", "county": "梁园区"}
+  ]
+}

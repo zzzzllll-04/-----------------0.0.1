@@ -1,0 +1,107 @@
+{
+  "description": "商丘市土壤数据 - 土壤类型、理化性质、养分含量、测土配方",
+  "source": "中国土壤数据库, 商丘市土地肥料管理站, 《植物营养与肥料学报》2023年",
+  "soilTypes": {
+    "primary": {
+      "name": "潮土",
+      "coverage": "全市85%以上耕地",
+      "parent": "河流冲积物（黄泛冲积平原）",
+      "features": "土层深厚，质地以粉砂壤土为主",
+      "subtypes": [
+        {
+          "name": "砂质潮土",
+          "features": "砂粒含量高，通透性好但保水保肥能力差"
+        },
+        {
+          "name": "壤质潮土",
+          "features": "不砂不粘，疏松易耕，保肥供肥性能好，为最理想耕作土壤"
+        },
+        {
+          "name": "粘质潮土（淤土）",
+          "features": "耕层为壤质粘土，保水保肥但耕性差"
+        },
+        {
+          "name": "碱化潮土（商丘湿碱潮泥土）",
+          "area": 5.5,
+          "areaUnit": "万亩",
+          "features": "pH高达8.6-9.8，有机质仅0.78%，全盐量0.50-0.80%，分布在背河洼地、槽形洼地和碟形洼地"
+        }
+      ]
+    },
+    "secondary": {
+      "name": "砂姜黑土",
+      "coverage": "商丘市部分区域（主要分布在商丘南部）",
+      "subtype": "姜底黑姜土",
+      "features": "土质粘重，透水性差，50cm以下出现砂姜含量>30%的砂姜土层",
+      "issues": "雨天不喝水，旱天张大嘴，易旱易涝"
+    }
+  },
+  "chemicalProperties": {
+    "chaoSoil": {
+      "ph": 8.5,
+      "phRange": [7.8, 9.8],
+      "organicMatter": 8.5,
+      "organicMatterUnit": "g/kg",
+      "cec": 2.2,
+      "cecUnit": "cmol/kg",
+      "totalNitrogen": 0.6,
+      "totalNitrogenUnit": "g/kg",
+      "availablePhosphorus": 23.3,
+      "availablePhosphorusUnit": "mg/kg",
+      "availablePotassium": 112,
+      "availablePotassiumUnit": "mg/kg",
+      "notes": "商丘潮土区CEC极低(河南省潮土区最低)，保肥能力弱"
+    },
+    "shajiangBlackSoil": {
+      "ph": 7.95,
+      "phRange": [7.8, 8.1],
+      "organicMatter": 13.0,
+      "organicMatterUnit": "g/kg",
+      "cec": 22.5,
+      "cecRange": [15, 30],
+      "cecUnit": "cmol/kg",
+      "totalNitrogen": 0.8,
+      "totalNitrogenUnit": "g/kg",
+      "availablePhosphorus": 4.1,
+      "availablePhosphorusUnit": "mg/kg",
+      "availablePotassium": 143.1,
+      "availablePotassiumUnit": "mg/kg"
+    }
+  },
+  "overallFertility": {
+    "level": "中上等",
+    "organicMatter": 7.9,
+    "organicMatterUnit": "%",
+    "totalNitrogen": 0.92,
+    "totalNitrogenUnit": "%",
+    "availablePhosphorus": 18.46,
+    "availablePhosphorusUnit": "mg/kg",
+    "availablePotassium": 124.83,
+    "availablePotassiumUnit": "mg/kg",
+    "traceElements": {
+      "effectiveIron": 11.69,
+      "effectiveManganese": 12.52,
+      "effectiveCopper": 11.69,
+      "effectiveZinc": 1.37,
+      "waterSolubleBoron": 0.55,
+      "effectiveMolybdenum": 1.75,
+      "effectiveSulfur": 14.91,
+      "unit": "mg/kg"
+    }
+  },
+  "improvement": {
+    "mainIssues": [
+      "潮土区pH偏高（8.5，局部达9.8），属碱性土壤",
+      "有机质和CEC偏低，保肥供肥能力不足",
+      "砂姜黑土区质地粘重，易旱易涝",
+      "2006-2019年化肥施用量增加73.8%，作物产量仅增4.2%"
+    ],
+    "recommendations": [
+      "加强秸秆还田和有机肥施用",
+      "推广测土配方施肥技术",
+      "碱化潮土区引黄灌淤压盐碱",
+      "砂姜黑土区改善排水条件",
+      "氮磷钾合理配比，优化施肥结构"
+    ]
+  }
+}

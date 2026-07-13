@@ -1,0 +1,77 @@
+{
+  "description": "商丘市高标准农田建设数据 - 区县分布、年度任务、投资",
+  "source": "商丘市人民政府, 商丘市农业农村局, 河南省人民政府",
+  "updateDate": "2024-2025",
+  "summary": {
+    "totalBuiltBy2024": 787,
+    "unit": "万亩（2019-2024年累计）",
+    "threeYearPlan2023_2025": 140,
+    "threeYearPlanUnit": "万亩（示范区）",
+    "planBreakdown": {
+      "2023": 57.22,
+      "2024": 42.78,
+      "2025": 40
+    },
+    "layoutDescription": "构建东、中、西三线重点项目区",
+    "eastLine": "虞城县、夏邑县、永城市",
+    "centralLine": "梁园区、睢阳区、市城乡一体化示范区、柘城县",
+    "westLine": "民权县、睢县、宁陵县"
+  },
+  "annualConstructionByDistrict": {
+    "unit": "万亩",
+    "years": [2019, 2020, 2021, 2022, 2023],
+    "data": [
+      {"district": "永城市", "values": [18.7, 27.0, 7.0, 19.5, 3.5], "total2019_2024": 188.7, "investment": "16.23亿元"},
+      {"district": "夏邑县", "values": [8.5, 8.0, 18.0, 13.0, 2.6]},
+      {"district": "虞城县", "values": [7.5, 7.5, 13.0, 19.0, 8.0]},
+      {"district": "睢县", "values": [5.5, 5.5, 10.0, 15.0, 5.7]},
+      {"district": "民权县", "values": [5.0, 8.0, 18.0, 7.0, null]},
+      {"district": "柘城县", "values": [7.0, 6.5, 9.5, 8.0, null]},
+      {"district": "宁陵县", "values": [6.0, 6.0, 9.5, 5.6, null]},
+      {"district": "睢阳区", "values": [4.5, 5.0, 3.0, 0.9, null]},
+      {"district": "梁园区", "values": [3.0, 1.5, 1.0, null, null]},
+      {"district": "示范区", "values": [1.0, 2.0, 3.0, 1.5, null]}
+    ],
+    "annualTotal": [66.7, 77.0, 92.0, 89.5, 19.8]
+  },
+  "construction2024": {
+    "totalNewAndUpgrade": 59.72,
+    "unit": "万亩",
+    "details": [
+      {"project": "增发国债项目", "counties": ["虞城县", "宁陵县"], "area": 19.5}
+    ]
+  },
+  "construction2025": {
+    "specialTreasuryBondProject": {"area": 44.09, "counties": 6},
+    "newHighStandardFarmland": {"area": 8.4},
+    "upgradeHighStandardFarmland": {"area": 30.6},
+    "pilotProjects": [
+      {"county": "虞城县", "area": 30, "type": "河南省大项目试点（第一批）"},
+      {"county": "睢阳区", "area": 30, "type": "河南省大项目试点（第一批）"},
+      {"county": "永城市", "area": 12, "type": "推进建设"}
+    ],
+    "plannedProjects": [
+      {"name": "梁园区水池铺镇、李庄镇项目", "county": "梁园区", "towns": ["水池铺镇", "李庄镇"], "area": 1.8},
+      {"name": "梁园区王楼镇、水池铺镇项目", "county": "梁园区", "towns": ["王楼镇", "水池铺镇"], "area": 1.5},
+      {"name": "宁陵县项目", "county": "宁陵县", "area": "待公示"},
+      {"name": "民权县项目", "county": "民权县", "area": "待公示"},
+      {"name": "永城市项目", "county": "永城市", "area": "待公示"},
+      {"name": "柘城县项目", "county": "柘城县", "area": "待公示"}
+    ]
+  },
+  "ninglingPlan": {
+    "total": 11,
+    "unit": "万亩",
+    "byYear": {
+      "2023": 6,
+      "2024": 1.5,
+      "2025": 3.5
+    }
+  },
+  "yongchengHighlight": {
+    "totalHighStandardFarmland": "188.7万亩（2019-2024年累计）",
+    "totalInvestment": "16.23亿元",
+    "grainOutput2025": "近36.06亿斤",
+    "grainOutputProvinceRank": "连续多年居河南省第二位"
+  }
+}

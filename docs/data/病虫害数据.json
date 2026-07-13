@@ -1,0 +1,252 @@
+{
+  "description": "商丘市农作物主要病虫害数据 - 小麦、玉米病虫害种类、防治适期、推荐药剂",
+  "source": "商丘市农业农村局, 商丘市农林科学院, 全国农技中心, 睢县农技推广服务中心",
+  "updateDate": "2024-2025",
+  "wheat": {
+    "diseases": [
+      {
+        "name": "条锈病",
+        "pathogen": "Puccinia striiformis f. sp. tritici",
+        "keyPeriod": "拔节至孕穗期（4月上中旬）",
+        "threshold": "病叶率 ≥ 0.5%",
+        "strategy": "带药侦查，发现一点控制一片，发现一片防治全田",
+        "recommendedPesticides": [
+          {"name": "氟环唑", "type": "三唑类"},
+          {"name": "烯唑醇", "type": "三唑类", "dosage": "12.5% WP 25-40g/亩"},
+          {"name": "戊唑醇", "type": "三唑类", "dosage": "25% WP 28-32g/亩"},
+          {"name": "己唑醇", "type": "三唑类", "dosage": "40% SC 10-13mL/亩"},
+          {"name": "苯甲·丙环唑", "type": "复配剂"},
+          {"name": "丙硫菌唑·戊唑醇", "type": "复配剂"}
+        ]
+      },
+      {
+        "name": "赤霉病",
+        "pathogen": "Fusarium graminearum",
+        "keyPeriod": "抽穗至扬花初期（4月中下旬）",
+        "threshold": "齐穗至扬花初期，见花打药",
+        "strategy": "可防不可治，必须提前预防；施药后3-6小时内遇雨及时补治；连续阴雨隔5-7天再防1次",
+        "recommendedPesticides": [
+          {"name": "戊唑·咪鲜胺", "type": "复配剂"},
+          {"name": "氰烯菌酯", "type": "氰基丙烯酸酯类"},
+          {"name": "丙硫菌唑", "type": "三唑硫酮类"},
+          {"name": "丙唑·戊唑醇", "type": "复配剂"},
+          {"name": "氰烯·戊唑醇", "type": "复配剂"},
+          {"name": "氰烯·己唑醇", "type": "复配剂"}
+        ],
+        "notes": "注意交替轮换用药，延缓抗药性"
+      },
+      {
+        "name": "纹枯病",
+        "pathogen": "Rhizoctonia cerealis",
+        "keyPeriod": "返青至拔节期（2月下旬-3月）",
+        "threshold": "病株率 10%-15%",
+        "strategy": "药液喷淋在麦株茎基部，加大用水量",
+        "recommendedPesticides": [
+          {"name": "井冈霉素", "type": "抗生素类"},
+          {"name": "噻呋酰胺", "type": "酰胺类"},
+          {"name": "己唑醇", "type": "三唑类"},
+          {"name": "戊唑醇", "type": "三唑类", "dosage": "25% WP 28-32g/亩"},
+          {"name": "丙环唑", "type": "三唑类"},
+          {"name": "申嗪霉素", "type": "抗生素类"},
+          {"name": "多抗霉素", "type": "抗生素类"},
+          {"name": "井冈·枯草芽孢杆菌", "type": "生物制剂", "dosage": "6% 100-120g/亩"},
+          {"name": "肟菌·戊唑醇", "type": "复配剂", "dosage": "30% SC 40-50mL/亩"}
+        ],
+        "notes": "严重田块隔7-10天再喷1次"
+      },
+      {
+        "name": "白粉病",
+        "pathogen": "Blumeria graminis f. sp. tritici",
+        "keyPeriod": "拔节至灌浆期",
+        "threshold": "病叶率 ≥ 10%",
+        "recommendedPesticides": ["戊唑醇", "己唑醇", "丙环唑", "嘧菌酯", "吡唑醚菌酯"]
+      },
+      {
+        "name": "茎基腐病",
+        "pathogen": "Fusarium pseudograminearum",
+        "keyPeriod": "播种期预防为主（药剂拌种）",
+        "recommendedPesticides": ["苯醚甲环唑", "戊唑醇悬浮种衣剂拌种"]
+      },
+      {
+        "name": "黄花叶病",
+        "pathogen": "Wheat yellow mosaic virus (WYMV)",
+        "keyPeriod": "返青期",
+        "strategy": "以抗病品种为主，无特效药",
+        "notes": "东部麦区重点关注"
+      }
+    ],
+    "pests": [
+      {
+        "name": "麦蚜（穗蚜）",
+        "scientificName": "Sitobion avenae / Rhopalosiphum padi",
+        "keyPeriod": "返青拔节期 + 灌浆期",
+        "threshold": "返青拔节期百株蚜量≥200头；灌浆期百穗蚜量≥800头",
+        "recommendedPesticides": [
+          {"name": "吡虫啉", "type": "烟碱类"},
+          {"name": "啶虫脒", "type": "烟碱类"},
+          {"name": "吡蚜酮", "type": "吡啶类"},
+          {"name": "噻虫嗪", "type": "烟碱类"},
+          {"name": "噻虫胺", "type": "烟碱类"},
+          {"name": "高效氯氟氰菊酯", "type": "拟除虫菊酯类"},
+          {"name": "氟啶虫酰胺", "type": "新型杀虫剂"}
+        ],
+        "biologicalControl": "种植蜜源植物、释放瓢虫及蚜茧蜂等天敌昆虫"
+      },
+      {
+        "name": "麦蜘蛛",
+        "scientificName": "Penthaleus major",
+        "keyPeriod": "返青至拔节期",
+        "threshold": "单行尺行长≥200头",
+        "recommendedPesticides": ["阿维菌素", "哒螨灵", "联苯菊酯"]
+      },
+      {
+        "name": "吸浆虫",
+        "scientificName": "Sitodiplosis mosellana",
+        "keyPeriod": "蛹期（4月中旬）+ 成虫期（4月下旬-5月上旬）",
+        "recommendedPesticides": ["毒死蜱（土壤处理）", "高效氯氟氰菊酯（成虫期喷雾）"]
+      }
+    ],
+    "comprehensiveManagement": {
+      "oneSprayThreePrevention": "一喷三防：一次施药实现防病虫、防早衰、防干热风，促灌浆、增单产、提品质",
+      "timing": "灌浆期",
+      "formula": "杀菌剂 + 杀虫剂 + 植物生长调节剂（芸苔素内酯）+ 叶面肥（磷酸二氢钾）",
+      "preHarvestInterval": "收获前15天内禁止用药"
+    }
+  },
+  "corn": {
+    "diseases": [
+      {
+        "name": "南方锈病",
+        "pathogen": "Puccinia polysora",
+        "keyPeriod": "灌浆期（8月）",
+        "riskLevel": "区域性重发流行风险高",
+        "strategy": "选用抗病品种；发病初期及时喷药；隔7-10天再喷1次",
+        "recommendedPesticides": [
+          {"name": "吡唑醚菌酯", "type": "甲氧基丙烯酸酯类"},
+          {"name": "苯醚甲环唑", "type": "三唑类"},
+          {"name": "肟菌·戊唑醇", "type": "复配剂"},
+          {"name": "唑醚·氟环唑", "type": "复配剂"},
+          {"name": "唑醚·戊唑醇", "type": "复配剂"}
+        ],
+        "notes": "防治锈病可添加茶·黄液等助剂提高防效"
+      },
+      {
+        "name": "大斑病",
+        "pathogen": "Exserohilum turcicum",
+        "keyPeriod": "抽雄至灌浆期",
+        "recommendedPesticides": ["吡唑醚菌酯", "苯醚甲环唑", "嘧菌酯"]
+      },
+      {
+        "name": "小斑病",
+        "pathogen": "Bipolaris maydis",
+        "keyPeriod": "拔节至灌浆期",
+        "recommendedPesticides": ["吡唑醚菌酯", "苯醚甲环唑", "戊唑醇"]
+      },
+      {
+        "name": "褐斑病",
+        "pathogen": "Physoderma maydis",
+        "keyPeriod": "拔节至抽雄期",
+        "recommendedPesticides": ["吡唑醚菌酯", "苯醚甲环唑", "戊唑醇"]
+      },
+      {
+        "name": "茎腐病（青枯病）",
+        "pathogen": "Fusarium spp. / Pythium spp.",
+        "keyPeriod": "灌浆至成熟期",
+        "recommendedPesticides": ["以抗病品种和栽培措施为主，化学防治效果有限"]
+      },
+      {
+        "name": "穗腐病",
+        "pathogen": "Fusarium verticillioides / Aspergillus flavus",
+        "keyPeriod": "抽雄至灌浆期",
+        "strategy": "防虫（减少虫伤）+ 杀菌剂预防",
+        "recommendedPesticides": ["吡唑醚菌酯", "苯醚甲环唑"]
+      }
+    ],
+    "pests": [
+      {
+        "name": "草地贪夜蛾",
+        "scientificName": "Spodoptera frugiperda",
+        "keyPeriod": "全生育期（重点苗期至抽雄期）",
+        "riskLevel": "偏重发生",
+        "strategy": "成虫期诱杀 + 卵期生物防治 + 低龄幼虫化学防治",
+        "recommendedPesticides": [
+          {"name": "氯虫苯甲酰胺", "type": "双酰胺类"},
+          {"name": "甲维盐", "type": "生物源"},
+          {"name": "乙基多杀菌素", "type": "生物源"},
+          {"name": "茚虫威", "type": "噁二嗪类"},
+          {"name": "苏云金杆菌(Bt)", "type": "生物制剂"},
+          {"name": "球孢白僵菌", "type": "生物制剂"}
+        ],
+        "physicalControl": "成虫期用杀虫灯/性诱剂/食诱剂诱杀",
+        "biologicalControl": "卵期释放赤眼蜂等天敌"
+      },
+      {
+        "name": "玉米螟",
+        "scientificName": "Ostrinia furnacalis",
+        "keyPeriod": "心叶末期至抽雄期",
+        "riskLevel": "偏重发生",
+        "recommendedPesticides": [
+          {"name": "氯虫苯甲酰胺", "type": "双酰胺类"},
+          {"name": "高效氯氟氰菊酯", "type": "拟除虫菊酯类"},
+          {"name": "甲维盐", "type": "生物源"}
+        ],
+        "physicalControl": "杀虫灯诱杀成虫",
+        "biologicalControl": "释放赤眼蜂"
+      },
+      {
+        "name": "棉铃虫",
+        "scientificName": "Helicoverpa armigera",
+        "keyPeriod": "抽雄至灌浆期",
+        "riskLevel": "偏重发生",
+        "recommendedPesticides": [
+          {"name": "氯虫苯甲酰胺", "type": "双酰胺类"},
+          {"name": "甲维盐", "type": "生物源"},
+          {"name": "茚虫威", "type": "噁二嗪类"}
+        ]
+      },
+      {
+        "name": "粘虫",
+        "scientificName": "Mythimna separata",
+        "keyPeriod": "苗期至拔节期",
+        "recommendedPesticides": ["高效氯氟氰菊酯", "氯虫苯甲酰胺", "甲维盐"]
+      },
+      {
+        "name": "二点委夜蛾",
+        "scientificName": "Athetis lepigone",
+        "keyPeriod": "苗期（麦茬免耕田重点）",
+        "recommendedPesticides": ["氯虫苯甲酰胺", "高效氯氟氰菊酯"]
+      },
+      {
+        "name": "蚜虫",
+        "scientificName": "Rhopalosiphum maidis",
+        "keyPeriod": "抽雄至灌浆期",
+        "recommendedPesticides": ["吡虫啉", "啶虫脒", "噻虫嗪"]
+      },
+      {
+        "name": "蓟马",
+        "scientificName": "Frankliniella williamsi",
+        "keyPeriod": "苗期",
+        "recommendedPesticides": ["噻虫嗪", "乙基多杀菌素"]
+      }
+    ],
+    "comprehensiveManagement": {
+      "oneSprayMultiPromotion": "一喷多促：杀虫剂 + 杀菌剂 + 叶面肥 + 调节剂一次喷施",
+      "timing": "灌浆期（8月）",
+      "formula": "杀虫剂（氯虫苯甲酰胺/茚虫威）+ 杀菌剂（吡唑醚菌酯/唑醚·戊唑醇）+ 磷酸二氢钾 + 芸苔素内酯 + 氨基酸水溶肥",
+      "applicationMethod": "植保无人机均匀喷雾，实现防病虫、防早衰、促灌浆"
+    }
+  },
+  "nationalPrediction2025": {
+    "totalCornPestArea": 11.1,
+    "totalCornPestAreaUnit": "亿亩次",
+    "assessment": "总体偏重发生",
+    "huangHuaiHaiKeyTargets": [
+      "玉米螟",
+      "棉铃虫",
+      "桃蛀螟",
+      "南方锈病",
+      "穗腐病"
+    ],
+    "otherTargets": ["粘虫", "甜菜夜蛾", "草地贪夜蛾", "二点委夜蛾", "蓟马", "蚜虫", "褐斑病", "小斑病", "弯孢叶斑病", "茎腐病"]
+  }
+}

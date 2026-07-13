@@ -1,0 +1,118 @@
+{
+  "description": "商丘市设施农业（蔬菜大棚）数据 - 面积、产量、分布",
+  "source": "商丘市农业农村局, 河南日报, 各县区农业农村局",
+  "updateDate": "2024-2025",
+  "overall": {
+    "totalVegetableArea": "280万亩以上（常年复合种植）",
+    "totalVegetableOutput": 650,
+    "totalVegetableOutputUnit": "万吨",
+    "totalVegetableOutputValue": 80,
+    "totalVegetableOutputValueUnit": "亿元",
+    "watermelonMelonArea": "40万亩以上",
+    "watermelonMelonOutput": "160多万吨",
+    "watermelonMelonOutputValue": "30多亿元",
+    "fruitTreeArea": "100万亩",
+    "fruitTreeOutput": "245万吨左右",
+    "fruitTreeOutputValue": "80多亿元",
+    "provinceRank": "河南省前列"
+  },
+  "byDistrict": [
+    {
+      "district": "梁园区",
+      "areas": [
+        {
+          "town": "孙福集乡",
+          "greenhouseCount": "3000多座",
+          "area": "10000多亩",
+          "crop": "小青菜",
+          "yieldPerMu": "4000-6000斤",
+          "netIncomePerMu": "约2000元",
+          "coldStorage": "30多座",
+          "cooperatives": 79
+        },
+        {
+          "town": "谢集镇",
+          "area": "超1万亩",
+          "crop": "小青菜",
+          "dailyShipment": "4-5万斤",
+          "netIncomePerMu": "1000-2000元"
+        },
+        {
+          "town": "水池铺镇",
+          "area": "4.3万亩",
+          "crop": "辣椒",
+          "coldStorage": "60余座（3.5万㎡）",
+          "annualFreezingCapacity": "240万吨",
+          "processingEnterprises": 10,
+          "householdsEngaged": "6000余户"
+        },
+        {
+          "town": "双八镇",
+          "greenhouseCount": "1680座",
+          "area": "1.12万亩",
+          "crop": "草莓",
+          "annualOutputValue": "9.02亿元（2024年）",
+          "employment": "8000人"
+        },
+        {
+          "town": "王楼镇韩小庄村",
+          "greenhouseCount": "30余座",
+          "area": "60亩（辐射周边超500亩、200座）",
+          "crop": "水果黄瓜",
+          "dailyOutput": "1500斤",
+          "employment": "200余人"
+        },
+        {
+          "town": "李庄镇闫庄新村",
+          "greenhouseCount": "200多座",
+          "crop": "蔬菜",
+          "annualOutput": "5000多吨",
+          "annualOutputValue": "560多万元",
+          "features": "智慧农场"
+        }
+      ]
+    },
+    {
+      "district": "睢阳区",
+      "areas": [
+        {
+          "town": "李口镇",
+          "greenhouseCount": "1701座",
+          "crop": "小青菜",
+          "annualOutputValue": "5100万元",
+          "harvestsPerYear": "7-8茬",
+          "averageIncomeIncrease": "2.1万元/户",
+          "subVillage": {
+            "name": "李帽头村",
+            "annualOutputValue": "810万元"
+          }
+        }
+      ],
+      "certifications": {
+        "geographicalIndication": 5,
+        "greenFood": 19,
+        "famousSpecialExcellentNew": 13
+      }
+    },
+    {
+      "district": "夏邑县",
+      "areas": [
+        {
+          "town": "北岭镇",
+          "area": "1000余亩",
+          "modernIndustrialParks": 2,
+          "crop": "黄瓜/蔬菜",
+          "yieldImprovement": "从传统1万斤翻倍至2万多斤/亩",
+          "smartGreenhouses": "30栋智能日光温室（每栋高5.8米、长130米、宽30米）",
+          "features": "配备物联网系统、自动化运输轨道、水肥一体化"
+        }
+      ]
+    }
+  ],
+  "developmentTrends": {
+    "intelligentUpgrade": "物联网实时监测温湿度，自动化水肥管理，运输小火车替代人工搬运",
+    "brandDevelopment": "多产品获'名特优新'认证",
+    "policySupport": "实施《2024-2025年度河南省设施蔬菜'百人指导、千人培训'农技提升行动实施方案》",
+    "fullChainExtension": "形成'种植—加工—电商—旅游'模式"
+  }
+}

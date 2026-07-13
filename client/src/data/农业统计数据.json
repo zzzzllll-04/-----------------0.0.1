@@ -1,0 +1,88 @@
+{
+  "description": "商丘市农业统计数据 - 耕地面积、粮食种植面积与产量、单产等核心农业指标",
+  "source": "商丘市统计局, 国家统计局商丘调查队, 商丘市农业农村局",
+  "dataYear": "2024-2025",
+  "farmland": {
+    "totalCultivatedArea": 1025,
+    "unit": "万亩",
+    "basicFarmlandArea": 939,
+    "basicFarmlandRetentionRate": 0.91,
+    "newFarmlandSince2018": 11,
+    "totalHighStandardFarmland": 325,
+    "newHighStandardFarmland2024": 59.72
+  },
+  "plantingArea2024": {
+    "unit": "万亩",
+    "totalGrainArea": 1647.5,
+    "totalGrainAreaChange": -3.29,
+    "wheat": 906.03,
+    "wheatChange": -2.60,
+    "corn": 658.62,
+    "cornChange": -0.79,
+    "vegetablesAndFungi": 370.09,
+    "vegetablesChange": 7.24
+  },
+  "grainYield2024": {
+    "unit": "万吨",
+    "totalGrain": 714.47,
+    "totalGrainInJin": 142.9,
+    "totalGrainChange": -0.004,
+    "totalGrainProvinceRank": 3,
+    "summerGrain": 452.18,
+    "summerGrainChange": 0.083,
+    "autumnGrain": 262.29,
+    "autumnGrainChange": -0.125,
+    "wheatYield": 452.14,
+    "wheatYieldInJin": 90.42,
+    "wheatYieldChange": 0.083,
+    "cornYield": 244.42,
+    "cornYieldChange": -0.126,
+    "notes": "小麦产量占全省1/8、全国3%；粮食总产连续9年稳定在140亿斤以上"
+  },
+  "grainYield2025": {
+    "unit": "万吨",
+    "totalGrain": 735.25,
+    "totalGrainInJin": 147.05,
+    "totalGrainChange": 0.029,
+    "notes": "连续10年稳定在140亿斤以上，超额完成145亿斤目标"
+  },
+  "perMuYield2024": {
+    "unit": "斤/亩",
+    "wheat": 977,
+    "corn": 804,
+    "soybean": 382
+  },
+  "agriculturalEconomy2024": {
+    "agricultureForestryAnimalHusbandryFisheryOutput": 922,
+    "unit": "亿元",
+    "period": "前三季度",
+    "provinceRank": 5,
+    "primaryIndustryAddedValue": 502,
+    "primaryIndustryProvinceRank": 2,
+    "mechanizationRate": 0.9892,
+    "improvedSeedCoverageRate": 0.98,
+    "wheatSeedProductionArea": 40,
+    "wheatSeedProductionUnit": "万亩",
+    "wheatSeedOutput": 1.8,
+    "wheatSeedOutputUnit": "亿公斤"
+  },
+  "productionTargets2025": {
+    "grainPlantingArea": "1600万亩以上",
+    "grainOutputTarget": "145亿斤以上",
+    "actualGrainOutput": "147.05亿斤（超额完成）",
+    "primaryIndustryGrowth": "3.5%以上",
+    "actualPrimaryIndustryGrowth": "4.3%"
+  },
+  "historicalGrainOutput": {
+    "unit": "亿斤",
+    "data": [
+      {"year": 2019, "output": null, "notes": "需从统计年鉴补充"},
+      {"year": 2020, "output": 148.38, "notes": "创历史新高"},
+      {"year": 2021, "output": null, "notes": "需从统计年鉴补充"},
+      {"year": 2022, "output": null, "notes": "需从统计年鉴补充"},
+      {"year": 2023, "output": null, "notes": "需从统计年鉴补充"},
+      {"year": 2024, "output": 142.9, "notes": "全省第3位"},
+      {"year": 2025, "output": 147.05, "notes": "连续10年稳定在140亿斤以上"}
+    ]
+  }
+}
